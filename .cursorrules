@@ -1,0 +1,28 @@
+# Project Rules - Yasir Noor Portfolio
+
+## Technical Standards
+- **Framework**: Next.js 15+ App Router.
+- **Styling**: Tailwind CSS v4 (CSS-first approach).
+- **Icons**: Lucide React.
+- **Animations**: Framer Motion (use `framer-motion` for complex sequences, Tailwind for simple ones).
+- **Layout**: Mobile-first, responsive grid/flex systems.
+- **State Management**: React `useState`/`useContext` (keep it close to where it's used).
+- **Components**: Functional components with TypeScript. Prefer Server Components for data fetching.
+
+## UI/UX Principles
+- **Aesthetic**: Premium Dark SaaS (Inter font, subtle borders, high contrast for text, low contrast for backgrounds).
+- **Micro-interactions**: Hover states for all interactive elements. Smooth entry animations for sections.
+- **Performance**: Optimize images with `next/image`. Use dynamic imports for heavy client components.
+- **Conversion**: CTAs must be prominent. Keep the user journey focused on "Contact" or "View Projects".
+
+## File Structure
+- `src/components/ui`: Atomic shadcn/ui components.
+- `src/components/sections`: Landing page blocks.
+- `src/data`: Static content registries.
+- `src/lib`: Shared utilities, hooks, and types.
+
+## AI Assistant Guidelines
+- Always follow the "Premium Dark SaaS" design system.
+- Ensure all components are accessible (ARIA labels, keyboard navigation).
+- Maintain 100% TypeScript type safety.
+- Document complex logic with concise comments.
